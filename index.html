@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>D&amp;T — The 25th Frame. A film in five evenings</title>
+<meta name="description" content="D&amp;T, twenty-five years together. A film in five evenings: Spain, France, Casino, Cabaret and the Gala dinner. Our guests are the stars. By invitation only.">
+<meta property="og:title" content="D&amp;T — The 25th Frame">
+<meta property="og:description" content="Twenty-five years together. A film in five evenings. Lights, camera, your entrance.">
+<meta property="og:image" content="https://headlinersevent.github.io/dt25/img/og.jpg">
+<meta property="og:url" content="https://headlinersevent.github.io/dt25/">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a0304">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0304'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23e3272f'%3E25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts.css?v=7">
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="dt.css?v=10">
+</head>
+<body class="locked">
+
+<!-- CURTAIN INTRO -->
+<div class="curtain" id="curtain" role="dialog" aria-label="Enter the invitation">
+  <div class="curtain__half curtain__half--l"></div>
+  <div class="curtain__half curtain__half--r"></div>
+  <div class="lang lang--curtain" role="group" aria-label="Language" data-noi18n><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button><button type="button" data-lang="ka" aria-pressed="false">GE</button></div>
+  <div class="curtain__center" id="curtainCenter">
+    <p class="eyebrow">By invitation only</p>
+    <p class="curtain__mark" aria-label="D and T"><span class="mono"><b>D</b><i>&amp;</i><b>T</b></span></p>
+    <p class="curtain__date">The 25th Frame</p>
+    <button class="btn btn--ghost" id="enter" type="button">Open the invitation</button>
+    <button class="link" id="enterSilent" type="button">enter in silence</button>
+    <p class="curtain__safe">Lights · Camera · Your entrance</p>
+  </div>
+  <div class="count" aria-hidden="true"><span>3</span><span>2</span><span>1</span></div>
+</div>
+
+<!-- FLASH LAYERS -->
+<div class="flash" id="flash" aria-hidden="true"></div>
+<div class="fx" id="fx" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#cover" class="nav__mark" aria-label="D and T 25, back to top">D&amp;T<span>·</span>25</a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#program">Evenings</a>
+    <a href="#looks">Dress code</a>
+    <a href="#ice">Ice</a>
+    <a href="#rsvp">Your entrance</a>
+  </nav>
+  <div class="nav__side">
+  <div class="lang" role="group" aria-label="Language" data-noi18n><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button><button type="button" data-lang="ka" aria-pressed="false">GE</button></div>
+  <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Turn music on">
+    <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="sound__label">Music</span>
+  </button>
+  </div>
+</header>
+
+<main>
+  <!-- COVER -->
+  <section class="cover cover--mono" id="cover">
+    <div class="cover__bg" aria-hidden="true"></div>
+    <p class="cover__issue"><span>Twenty-five years together</span><i> · </i><span data-ctx="top">A film in five evenings</span></p>
+    <div class="cover__center">
+      <h1 class="cover__mast" aria-label="D and T, The 25th Frame"><span class="mono"><b>D</b><i>&amp;</i><b>T</b></span></h1>
+      <p class="cover__sub">The 25th Frame</p>
+    </div>
+    <div class="cover__lines">
+      <p class="cl cl--a"><span>Reels I–V</span>Five evenings,<br><em>one film</em></p>
+      <p class="cl cl--b"><span>Cast</span>Starring:<br><em>our guests</em></p>
+    </div>
+    <div class="cover__foot">
+      <span>D&amp;T · 25 years</span>
+      <svg class="barcode" viewBox="0 0 120 34" aria-hidden="true" id="barcode"></svg>
+      <span>By invitation only</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Lights</span><b>✦</b><span>Camera</span><b>✦</b><span>Action</span><b>✦</b><span>25 years</span><b>✦</b><span>Spain</span><b>✦</b><span>France</span><b>✦</b><span>Casino</span><b>✦</b><span>Cabaret</span><b>✦</b><span>The Premiere</span><b>✦</b><span>Your entrance</span><b>✦</b>
+      <span>Lights</span><b>✦</b><span>Camera</span><b>✦</b><span>Action</span><b>✦</b><span>25 years</span><b>✦</b><span>Spain</span><b>✦</b><span>France</span><b>✦</b><span>Casino</span><b>✦</b><span>Cabaret</span><b>✦</b><span>The Premiere</span><b>✦</b><span>Your entrance</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- DETAILS -->
+  <section class="details" id="details">
+    <div class="wrap">
+      <p class="credit reveal">Now showing</p>
+      <div class="details__grid">
+        <div class="details__date reveal">
+          <span class="d-num">25</span>
+          <span class="d-month">years<br><em>together, D&amp;T</em></span>
+        </div>
+        <dl class="details__list reveal">
+          <div><dt>Genre</dt><dd>A love story<small>a film in five evenings</small></dd></div>
+          <div><dt>Starring</dt><dd>You<small>every guest is a character in the picture</small></dd></div>
+          <div><dt>Directed by</dt><dd>D&amp;T<small>twenty-five years in a single frame</small></dd></div>
+        </dl>
+      </div>
+      <div class="details__actions reveal">
+        <a class="btn" href="#program">See the programme</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="letter wrap">
+    <div class="letter__text">
+      <p class="credit reveal">Prologue</p>
+      <h2 class="h2 reveal">Twenty-five years.<br>Five evenings.<br><em>One film.</em></h2>
+      <p class="dropcap reveal">They say the twenty-fifth frame is invisible to the eye, yet it is the one that stays in the memory. In twenty-five years we have collected enough frames for a whole film. So we have decided to shoot it with you: five evenings, five genres, and in every one of them you play the lead.</p>
+      <p class="reveal">The script is written and the lights are set. All we need now is your entrance.</p>
+      <p class="sign reveal">— D&amp;T</p>
+    </div>
+    <figure class="letter__img reveal">
+      <img src="img/ice-logo.webp?v=1" alt="A block of ice with red petals frozen inside and the D&amp;T 25 monogram" loading="lazy">
+      <figcaption>Ice, red flowers, D&amp;T</figcaption>
+    </figure>
+  </section>
+
+  <!-- PROGRAM -->
+  <section class="program" id="program">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="credit">Storyboard</p>
+        <h2 class="h2">Five evenings</h2>
+      </header>
+      <ol class="acts acts--5">
+        <li class="act reveal">
+          <a href="#d1"><figure><img src="img/d1-d.webp?v=1" alt="A Spanish guitar and red petals" loading="lazy"></figure></a>
+          <span class="act__num">I</span>
+          <div class="act__txt"><h3><a href="#d1">Spain</a></h3><p>Flamenco, guitars and red petals.</p><p class="act__dress"><span class="dots"><i style="--c:#c4161c"></i><i style="--c:#0b0b0b"></i><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i></span>Scarlet &amp; Black</p></div>
+        </li>
+        <li class="act reveal">
+          <a href="#d2"><figure><img src="img/p-piano.webp?v=1" alt="A white grand piano by a window with sheer curtains" loading="lazy"></figure></a>
+          <span class="act__num">II</span>
+          <div class="act__txt"><h3><a href="#d2">France</a></h3><p>White Party: oysters, ballet and a white grand piano.</p><p class="act__dress"><span class="dots"><i style="--c:#fdfbf7"></i><i style="--c:#efe6d6"></i><i style="--c:#e2d2b6"></i></span>Total White</p></div>
+        </li>
+        <li class="act reveal">
+          <a href="#d3"><figure><img src="img/p-emerald.webp?v=1" alt="A woman seen from behind in a sequinned hat and long earrings against emerald light" loading="lazy"></figure></a>
+          <span class="act__num">III</span>
+          <div class="act__txt"><h3><a href="#d3">Casino</a></h3><p>Cards, chips and dice in ice.</p><p class="act__dress"><span class="dots"><i style="--c:#0b0b0b"></i><i style="--c:#0f5a43"></i><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i></span><span>Black Tie · <span class="nw">Emerald &amp; Gold</span></span></p></div>
+        </li>
+        <li class="act reveal">
+          <a href="#d4"><figure><img src="img/d4-a.webp?v=1" alt="The silhouette of a performer with feather fans" loading="lazy"></figure></a>
+          <span class="act__num">IV</span>
+          <div class="act__txt"><h3><a href="#d4">Cabaret</a></h3><p>Feathers, cancan and red velvet.</p><p class="act__dress"><span class="dots"><i style="--c:#6d0f1c"></i><i style="--c:#0b0b0b"></i><i style="--c:linear-gradient(135deg,#b89a6a,#f3e3c3 45%,#d2b98c 60%,#f7ecd6)"></i></span>Burgundy, Black &amp; Sparkle</p></div>
+        </li>
+        <li class="act reveal">
+          <a href="#d5"><figure><img src="img/p-blossom.webp?v=1" alt="A white blossom tree above a table of candles" loading="lazy"></figure></a>
+          <span class="act__num">V</span>
+          <div class="act__txt"><h3><a href="#d5">Gala dinner</a></h3><p>A red carpet and the premiere of the film.</p><p class="act__dress"><span class="dots"><i style="--c:#0b0b0b"></i><i style="--c:#fdfbf7"></i><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i><i style="--c:linear-gradient(135deg,#7c7c84,#f2f2f5 45%,#a8a8b0 60%,#e4e4ea)"></i></span>Black Tie</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ev" id="d1">
+    <figure class="ev__hero">
+      <img src="img/p-torero-wide.webp?v=1" alt="The gold-embroidered shoulder of a torero's suit of lights and a red cape by candlelight" loading="lazy">
+      <figcaption class="ev__title reveal">
+        <span class="ev__num" aria-hidden="true">I</span>
+        <p class="credit">Evening one · Spain</p>
+        <h2 class="h2">Flamenco<br><em>and red petals</em></h2>
+      </figcaption>
+    </figure>
+    <div class="wrap ev__body">
+      <div class="ev__text">
+        <p class="ev__lead reveal">The first frame is shot in Spain. Candles, fans and guitars, red petals underfoot and a rhythm that will not let you sit still.</p>
+        <dl class="credits reveal"><div><dt>On stage</dt><dd>Flamenco, guitars and toreros in embroidered suits of lights.</dd></div><div><dt>Music</dt><dd>Live percussion alongside the DJ, and Gipsy Kings classics.</dd></div><div><dt>In the frame</dt><dd>Candles, lace fans and red petals.</dd></div></dl>
+        <div class="look reveal">
+          <p class="look__k">Dress code</p>
+          <p class="look__n">Scarlet &amp; Black</p>
+          <ul class="look__sw"><li><i style="--c:#c4161c"></i>Scarlet</li><li><i style="--c:#0b0b0b"></i>Black</li><li><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i>Gold accents</li></ul>
+          <p class="look__t"><b>For her</b>A red or black gown, a flower in your hair, a fan in your hand.</p>
+          <p class="look__t"><b>For him</b>A black suit, a black or white shirt, a red pocket square.</p>
+        </div>
+        <div class="drink reveal">
+          <img src="img/d1-c.webp?v=1" alt="A red cocktail in a glass made of ice with frozen flowers and a red tassel" loading="lazy">
+          <div><p class="drink__k">Cocktail of the evening</p><p class="drink__n">Corrida</p><p class="drink__t">A red cocktail in a glass carved from ice. Scarlet flowers, D&amp;T and the number 25 are frozen inside. A red tassel on the stem.</p></div>
+        </div>
+      </div>
+      <div class="ev__pics ev__pics--one">
+        <figure class="reveal"><img src="img/p-candles.webp?v=1" alt="Gold candlesticks, cut crystal and candles on a dark table" loading="lazy"><figcaption>Scene 1 · Candlelight</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="ev ev--white ev--flip" id="d2">
+    <figure class="ev__hero">
+      <img src="img/p-white-hall.webp?v=1" alt="A hall dressed all in white: round tables, white flowers and strands of crystal" loading="lazy">
+      <figcaption class="ev__title reveal">
+        <span class="ev__num" aria-hidden="true">II</span>
+        <p class="credit">Evening two · France</p>
+        <h2 class="h2">White Party<br><em>haute couture</em></h2>
+      </figcaption>
+    </figure>
+    <div class="wrap ev__body">
+      <div class="ev__text">
+        <p class="ev__lead reveal">The second evening is all in white. Oysters and white wine, ballet by a white grand piano, and artists on stage painting a portrait in broad strokes.</p>
+        <dl class="credits reveal"><div><dt>On stage</dt><dd>Ballet, a white grand piano and a shadow theatre.</dd></div><div><dt>Art</dt><dd>Artists paint a portrait in bold strokes live on stage. Around the room, guests sit for their own portraits.</dd></div><div><dt>Table</dt><dd>Oysters, white wine and a wine auction.</dd></div></dl>
+        <div class="look reveal">
+          <p class="look__k">Dress code</p>
+          <p class="look__n">Total White</p>
+          <ul class="look__sw"><li><i style="--c:#fdfbf7"></i>White</li><li><i style="--c:#efe6d6"></i>Ivory</li><li><i style="--c:#e2d2b6"></i>Champagne</li></ul>
+          <p class="look__t"><b>For her</b>A white or ivory dress: silk, lace or tulle. Pearls encouraged.</p>
+          <p class="look__t"><b>For him</b>A white or ivory suit, a white shirt, pale shoes.</p>
+        </div>
+        <div class="drink reveal">
+          <img src="img/d2-c.webp?v=1" alt="A pale cocktail in an ice coupe with a white tassel and one red flower in the ice" loading="lazy">
+          <div><p class="drink__k">Cocktail of the evening</p><p class="drink__n">Haute Couture</p><p class="drink__t">Cocktails in the spirit of French couture. The D&amp;T logo and a single red flower are frozen in the ice. A white tassel on the stem.</p></div>
+        </div>
+      </div>
+      <div class="ev__pics">
+        <figure class="reveal"><img src="img/d2-a.webp?v=1" alt="Oysters on ice and white wine" loading="lazy"><figcaption>Scene 1 · Oysters &amp; white wine</figcaption></figure>
+        <figure class="reveal"><img src="img/d2-b.webp?v=1" alt="An artist's hand painting a portrait with a broad brush" loading="lazy"><figcaption>Scene 2 · A portrait in strokes</figcaption></figure>
+        <figure class="reveal"><img src="img/r-orchids.webp?v=1" alt="White orchids above crystal stands" loading="lazy"><figcaption>Scene 3 · White orchids</figcaption></figure>
+        <figure class="reveal"><img src="img/r-white.webp?v=1" alt="White flowers and crystals on a mirrored table" loading="lazy"><figcaption>Scene 4 · Crystal &amp; white</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="ev" id="d3">
+    <figure class="ev__hero">
+      <img src="img/d3-hero.webp?v=1" alt="A gaming table with chips, cards and a crystal glass" loading="lazy">
+      <figcaption class="ev__title reveal">
+        <span class="ev__num" aria-hidden="true">III</span>
+        <p class="credit">Evening three · Casino</p>
+        <h2 class="h2">Place<br><em>your bets</em></h2>
+      </figcaption>
+    </figure>
+    <div class="wrap ev__body">
+      <div class="ev__text">
+        <p class="ev__lead reveal">The third evening is a game. Cards, chips and dice frozen in ice. The number 25 glows on the screen, and tonight it is the lucky number.</p>
+        <dl class="credits reveal"><div><dt>The game</dt><dd>Cards and chips at the gaming tables.</dd></div><div><dt>On stage</dt><dd>Magicians: card tricks on stage and right at your table.</dd></div><div><dt>On screen</dt><dd>The 25 logo.</dd></div></dl>
+        <div class="look reveal">
+          <p class="look__k">Dress code</p>
+          <p class="look__n">Black Tie · <span class="nw">Emerald &amp; Gold</span></p>
+          <ul class="look__sw"><li><i style="--c:#0b0b0b"></i>Black</li><li><i style="--c:#0f5a43"></i>Emerald</li><li><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i>Gold</li></ul>
+          <p class="look__t"><b>For her</b>An evening gown in black, emerald or gold. Long gloves, bold jewels.</p>
+          <p class="look__t"><b>For him</b>A dinner jacket, a black bow tie, a white dress shirt.</p>
+        </div>
+        <div class="drink reveal">
+          <img src="img/d3-c.webp?v=1" alt="A dark red cocktail in an ice glass on green baize beside cards and chips" loading="lazy">
+          <div><p class="drink__k">Cocktail of the evening</p><p class="drink__n">Royal Flush</p><p class="drink__t">Cocktails in the spirit of a royal flush. Dice are frozen inside the ice cubes.</p></div>
+        </div>
+      </div>
+      <div class="ev__pics">
+        <figure class="reveal"><img src="img/d3-a.webp?v=1" alt="Two dice frozen in a cube of ice" loading="lazy"><figcaption>Scene 1 · Dice in ice</figcaption></figure>
+        <figure class="reveal"><img src="img/d3-b.webp?v=1" alt="A magician's hands and cards in mid-air" loading="lazy"><figcaption>Scene 2 · The magician</figcaption></figure>
+        <figure class="reveal"><img src="img/r-floor.webp?v=1" alt="A red and black chequered dance floor" loading="lazy"><figcaption>Scene 3 · The floor</figcaption></figure>
+        <figure class="reveal"><img src="img/r-tables.webp?v=1" alt="Black tables with gold and white flowers" loading="lazy"><figcaption>Scene 4 · The tables</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="ev ev--flip" id="d4">
+    <figure class="ev__hero">
+      <img src="img/r-cabaret.webp?v=1" alt="Cabaret dancers in black dresses and long white gloves under red stage lights" loading="lazy">
+      <figcaption class="ev__title reveal">
+        <span class="ev__num" aria-hidden="true">IV</span>
+        <p class="credit">Evening four · Cabaret</p>
+        <h2 class="h2">Feathers, cancan<br><em>and red velvet</em></h2>
+      </figcaption>
+    </figure>
+    <div class="wrap ev__body">
+      <div class="ev__text">
+        <p class="ev__lead reveal">The fourth evening is Paris in the 1920s. Tables right by the stage, a master of ceremonies announcing each act, and a final cancan that brings the whole room to its feet.</p>
+        <dl class="credits reveal"><div><dt>On stage</dt><dd>Cancan, burlesque with feather fans and a diva in a champagne glass.</dd></div><div><dt>In the air</dt><dd>An aerialist on a crystal chandelier.</dd></div><div><dt>Your host</dt><dd>A master of ceremonies in a top hat. He announces the guests as the stars of the revue.</dd></div><div><dt>Music</dt><dd>A live jazz band, then electro swing after midnight.</dd></div><div><dt>In the room</dt><dd>A champagne tower and cigarette girls with trays of sweets and masks.</dd></div></dl>
+        <div class="look reveal">
+          <p class="look__k">Dress code</p>
+          <p class="look__n">Burgundy, Black &amp; Sparkle</p>
+          <ul class="look__sw"><li><i style="--c:#6d0f1c"></i>Burgundy</li><li><i style="--c:#0b0b0b"></i>Black</li><li><i style="--c:linear-gradient(135deg,#b89a6a,#f3e3c3 45%,#d2b98c 60%,#f7ecd6)"></i>Champagne sequins</li></ul>
+          <p class="look__t"><b>For her</b>Sequins, fringe and feathers. A headpiece, long gloves, red lips.</p>
+          <p class="look__t"><b>For him</b>A black suit or tailcoat, a burgundy bow tie. A top hat, if you dare.</p>
+        </div>
+        <div class="drink reveal">
+          <img src="img/d4-c.webp?v=1" alt="An ice coupe with a red rose frozen inside, a black feather and a red tassel" loading="lazy">
+          <div><p class="drink__k">Cocktail of the evening</p><p class="drink__n">Cancan</p><p class="drink__t">A champagne cocktail in an ice coupe. A red rose is frozen in the ice, with a black feather and a red tassel beside it.</p></div>
+        </div>
+      </div>
+      <div class="ev__pics">
+        <figure class="reveal"><img src="img/p-revue.webp?v=1" alt="Showgirls in crystal fishnets and heels on a dark stage" loading="lazy"><figcaption>Scene 1 · The revue</figcaption></figure>
+        <figure class="reveal"><img src="img/d4-a.webp?v=1" alt="The silhouette of a performer with ostrich feather fans" loading="lazy"><figcaption>Scene 2 · Burlesque</figcaption></figure>
+        <figure class="reveal"><img src="img/r-feather.webp?v=1" alt="A feather cuff on a sequinned sleeve" loading="lazy"><figcaption>Scene 3 · Feathers &amp; sequins</figcaption></figure>
+        <figure class="reveal"><img src="img/r-curtain.webp?v=1" alt="A red velvet curtain and a stage spotlight" loading="lazy"><figcaption>Scene 4 · The curtain</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="ev" id="d5">
+    <figure class="ev__hero">
+      <img src="img/r-carpet.webp?v=1" alt="A red carpet in the spotlight, waiters with trays of champagne on both sides" loading="lazy">
+      <figcaption class="ev__title reveal">
+        <span class="ev__num" aria-hidden="true">V</span>
+        <p class="credit">Evening five · Gala dinner</p>
+        <h2 class="h2">The premiere<br><em>of The 25th Frame</em></h2>
+      </figcaption>
+    </figure>
+    <div class="wrap ev__body">
+      <div class="ev__text">
+        <p class="ev__lead reveal">The fifth evening is the premiere. A red carpet, flashbulbs and the big screen. We will screen the film we have been shooting for twenty-five years, and over the four evenings before this one.</p>
+        <dl class="credits reveal"><div><dt>Arrival</dt><dd>A red carpet, photographers and the D&amp;T 25 press wall.</dd></div><div><dt>On screen</dt><dd>The 25th Frame: twenty-five years of footage and the best moments from the four evenings.</dd></div><div><dt>Music</dt><dd>A symphony orchestra plays the great film scores.</dd></div><div><dt>Ceremony</dt><dd>Awards for our guests' leading roles, a few words from D&amp;T and the first dance.</dd></div><div><dt>Table</dt><dd>Dinner by candlelight, the cake and a D&amp;T 25 ice sculpture.</dd></div><div><dt>Finale</dt><dd>End credits with every guest's name, and fireworks.</dd></div></dl>
+        <div class="look reveal">
+          <p class="look__k">Dress code</p>
+          <p class="look__n">Black Tie</p>
+          <ul class="look__sw"><li><i style="--c:#0b0b0b"></i>Black</li><li><i style="--c:#fdfbf7"></i>White</li><li><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i>Gold</li><li><i style="--c:linear-gradient(135deg,#7c7c84,#f2f2f5 45%,#a8a8b0 60%,#e4e4ea)"></i>Silver</li></ul>
+          <p class="look__t"><b>For her</b>A floor-length gown in black, white, gold or silver. Diamonds, as many as you like.</p>
+          <p class="look__t"><b>For him</b>A dinner jacket, a black silk bow tie, a white dress shirt, patent leather shoes.</p>
+        </div>
+        <div class="drink reveal">
+          <img src="img/d5-c.webp?v=1" alt="An ice champagne coupe with red flowers in the ice and gold leaf" loading="lazy">
+          <div><p class="drink__k">Cocktail of the evening</p><p class="drink__n">The 25th Frame</p><p class="drink__t">Champagne in an ice coupe. Red flowers, D&amp;T and the number 25 are frozen inside. Gold leaf on top.</p></div>
+        </div>
+      </div>
+      <div class="ev__pics">
+        <figure class="reveal"><img src="img/p-champagne.webp?v=1" alt="Champagne flutes on a waiter's tray" loading="lazy"><figcaption>Scene 1 · Champagne</figcaption></figure>
+        <figure class="reveal"><img src="img/d5-b.webp?v=1" alt="Violins of the orchestra in a projector beam" loading="lazy"><figcaption>Scene 2 · The orchestra</figcaption></figure>
+        <figure class="reveal"><img src="img/p-black-table.webp?v=1" alt="Black glasses, gold cutlery and white flowers on a dinner table" loading="lazy"><figcaption>Scene 3 · The table</figcaption></figure>
+        <figure class="reveal"><img src="img/r-cake.webp?v=1" alt="A white tiered cake in the glow of crystal candelabra" loading="lazy"><figcaption>Scene 4 · The cake</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WARDROBE -->
+  <section class="looks" id="looks">
+    <div class="wrap looks__body">
+      <header class="section-head reveal">
+        <p class="credit">Wardrobe</p>
+        <h2 class="h2">Five evenings,<br><em>five looks</em></h2>
+        <p class="ice__lead">Every evening has its own palette. Pack five looks and you will always be in the frame.</p>
+      </header>
+      <ol class="looks__list reveal"><li><span>I</span><b>Spain</b><span class="dots"><i style="--c:#c4161c"></i><i style="--c:#0b0b0b"></i><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i></span><i>Scarlet &amp; Black</i></li><li><span>II</span><b>France</b><span class="dots"><i style="--c:#fdfbf7"></i><i style="--c:#efe6d6"></i><i style="--c:#e2d2b6"></i></span><i>Total White</i></li><li><span>III</span><b>Casino</b><span class="dots"><i style="--c:#0b0b0b"></i><i style="--c:#0f5a43"></i><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i></span><i>Black Tie · <span class="nw">Emerald &amp; Gold</span></i></li><li><span>IV</span><b>Cabaret</b><span class="dots"><i style="--c:#6d0f1c"></i><i style="--c:#0b0b0b"></i><i style="--c:linear-gradient(135deg,#b89a6a,#f3e3c3 45%,#d2b98c 60%,#f7ecd6)"></i></span><i>Burgundy, Black &amp; Sparkle</i></li><li><span>V</span><b>Gala dinner</b><span class="dots"><i style="--c:#0b0b0b"></i><i style="--c:#fdfbf7"></i><i style="--c:linear-gradient(135deg,#7a5a24,#e8cd8a 45%,#b08a45 60%,#f4e0a6)"></i><i style="--c:linear-gradient(135deg,#7c7c84,#f2f2f5 45%,#a8a8b0 60%,#e4e4ea)"></i></span><i>Black Tie</i></li></ol>
+    </div>
+  </section>
+
+  <!-- ICE -->
+  <section class="ice" id="ice">
+    <figure class="bleed reveal">
+      <img src="img/ice.webp?v=1" alt="Five glasses made of ice with red flowers on a dark bar" loading="lazy">
+      <figcaption class="bleed__cap"><span>The through line</span> Ice that runs through all five evenings</figcaption>
+    </figure>
+    <div class="wrap ice__body">
+      <header class="section-head reveal">
+        <p class="credit">The ice bar</p>
+        <h2 class="h2">Cocktails<br><em>served in ice</em></h2>
+        <p class="ice__lead">Each evening, cocktails are served in glasses carved from ice. Red flowers, the D&amp;T logo and the number 25 are frozen inside. The drink and the details change from one evening to the next.</p>
+      </header>
+      <ol class="ice__list reveal">
+        <li><span>I</span><b>Corrida</b><i>a red drink, scarlet flowers, a red tassel</i></li>
+        <li><span>II</span><b>Haute Couture</b><i>a pale drink, one red flower, a white tassel</i></li>
+        <li><span>III</span><b>Royal Flush</b><i>dice frozen in the ice</i></li>
+        <li><span>IV</span><b>Cancan</b><i>champagne, a rose and a black feather</i></li>
+        <li><span>V</span><b>The 25th Frame</b><i>champagne and gold</i></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FILM / CONTACT SHEET -->
+  <section class="sheet" id="sheet">
+    <div class="wrap sheet__head reveal">
+      <p class="credit">Contact sheet · roll 25</p>
+      <h2 class="h2">Tap a frame</h2>
+      <p class="sheet__counter">Flashes: <b id="shots">0</b></p>
+    </div>
+    <div class="film" id="film">
+      <div class="film__edge film__edge--t" aria-hidden="true"><span>D&amp;T 25 ▸ SAFETY FILM 5063</span><span>▸ SPAIN</span><span>D&amp;T 25 ▸ SAFETY FILM 5063</span><span>▸ FRANCE</span><span>D&amp;T 25 ▸ SAFETY FILM 5063</span><span>▸ CASINO</span><span>D&amp;T 25 ▸ SAFETY FILM 5063</span><span>▸ CABARET</span><span>D&amp;T 25 ▸ SAFETY FILM 5063</span><span>▸ PREMIERE</span></div>
+      <div class="strip" id="strip">
+        <figure class="frame"><img src="img/p-roses-bw.webp?v=1" alt="Roses and tall candles in glass" loading="lazy"><figcaption><b>1</b> ▸ 1A</figcaption></figure>
+        <figure class="frame"><img src="img/p-white-floor.webp?v=1" alt="A couple in black on a glossy white floor" loading="lazy"><figcaption><b>2</b> ▸ 2A</figcaption></figure>
+        <figure class="frame"><img src="img/p-bucket.webp?v=1" alt="Champagne bottles in a silver ice bowl" loading="lazy"><figcaption><b>3</b> ▸ 3A</figcaption></figure>
+        <figure class="frame"><img src="img/p-gloves.webp?v=1" alt="White gloves against a sequinned jacket" loading="lazy"><figcaption><b>4</b> ▸ 4A</figcaption></figure>
+        <figure class="frame"><img src="img/r-flutes.webp?v=1" alt="Rows of champagne flutes reflected in a glossy table" loading="lazy"><figcaption><b>5</b> ▸ 5A</figcaption></figure>
+        <figure class="frame"><img src="img/p-heels.webp?v=1" alt="Stiletto sandals on a floor of warm light" loading="lazy"><figcaption><b>6</b> ▸ 6A</figcaption></figure>
+        <figure class="frame"><img src="img/p-shadows.webp?v=1" alt="Dancers' long shadows across the floor" loading="lazy"><figcaption><b>7</b> ▸ 7A</figcaption></figure>
+        <figure class="frame"><img src="img/p-bass.webp?v=1" alt="A musician's hand on the strings of a bass guitar" loading="lazy"><figcaption><b>8</b> ▸ 8A</figcaption></figure>
+      </div>
+      <div class="film__edge film__edge--b" aria-hidden="true"><span>◂ 1</span><span>1A ◂</span><span>2</span><span>2A ◂</span><span>3</span><span>3A ◂</span><span>4</span><span>4A ◂</span><span>5</span><span>5A ◂</span><span>6</span><span>6A ◂</span><span>7</span><span>7A ◂</span><span>8</span><span>8A ◂</span></div>
+    </div>
+    <div class="wrap sheet__foot">
+      <p class="sheet__hint">swipe the filmstrip ↔</p>
+      <button class="btn" id="pose" type="button">Pose for the paparazzi</button>
+    </div>
+  </section>
+
+  <!-- SPREAD -->
+  <section class="spread">
+    <img src="img/r-lights.webp?v=1" alt="" loading="lazy">
+    <div class="spread__shade"></div>
+    <blockquote class="spread__q reveal">“Lights. Camera.<br><em>Your entrance.</em>”</blockquote>
+  </section>
+
+  <!-- RSVP -->
+  <section class="accr wrap" id="rsvp">
+    <div class="accr__head reveal">
+      <p class="credit">Your entrance</p>
+      <h2 class="h2">The part<br><em>is yours</em></h2>
+      <p class="muted">Five evenings · D&amp;T · Twenty-five years together</p>
+    </div>
+    <form class="accr__form reveal" id="form" novalidate>
+      <label class="field"><span>Your name in the credits</span><input type="text" id="guest" name="guest" autocomplete="name" maxlength="40"></label>
+      <button class="btn" type="submit">Accept the role</button>
+    </form>
+    <div class="badge" id="badge" hidden aria-live="polite">
+      <div class="badge__top"><span>Cast</span><span>N°25 · D&amp;T</span></div>
+      <p class="badge__mark"><span class="mono"><b>D</b><i>&amp;</i><b>T</b></span></p>
+      <p class="badge__name" id="badgeName">Role confirmed</p>
+      <p class="badge__meta" id="badgeMeta"></p>
+      <p class="badge__place">The 25th Frame · Five evenings</p>
+      <svg class="barcode barcode--light" viewBox="0 0 120 34" aria-hidden="true" id="barcode2"></svg>
+      <p class="badge__note">Take a screenshot as a keepsake</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__mark">D&amp;T · 25</p>
+  <p>Spain · France · Casino · Cabaret · <span class="nw">Gala dinner</span></p>
+  <p class="foot__fine">By invitation only</p>
+</footer>
+
+<audio id="music" src="audio/electro-swing-party.mp3" loop preload="none"></audio>
+<div class="grain" aria-hidden="true"></div>
+<script src="strings.js?v=6"></script>
+<script src="i18n.js?v=3"></script>
+<script src="app.js?v=15"></script>
+</body>
+</html>
